@@ -1,18 +1,15 @@
-# PPS-Self-Learning (programming through problem solving)
+# 💻 PPS-Self-Learning (programming through problem solving)
 Welcome to my repository for the Programming Through Problem Solving (PPS) coursework! This repository contains C programs covering file handling, AI-assisted debugging, and version control workflows.
 
-# Student details 
- *Student name*: kshitija Kunte
+## 🧑‍🎓 Student Details
+- **Student Name:** Kshitija Kunte
+- **Roll Number / PRN:** 12
+- **Course Name:** Programming Through Problem Solving (PPS)
+- **Branch / Department:** DS / First Year (Division F)
+- **Academic Year:** 2026-2027
 
- *Roll number* : 12 
 
- *course name* : programming for problem solving 
-
- *Branch* : First year CSE Data Science (Division F)
-
- *Academic Year* : 2026-2027
-
-# Repository strcture 
+# 📁 Repository strcture 
 
 assignment1_a.c - Syntax error fix (missing ; and &)
 
