@@ -1,28 +1,24 @@
 # PPS-Self-Learning (programming through problem solving)
-welcome to my repository for the programming through problem solving (pps) coursework .
+Welcome to my repository for the Programming Through Problem Solving (PPS) coursework! This repository contains C programs covering file handling, AI-assisted debugging, and version control workflows.
 
 # Student details 
-. Student name : kshitija Kunte
+ *Student name*: kshitija Kunte
 
-. Roll number : 12 
+ *Roll number* : 12 
 
-. course name : programming for problem solving 
+ *course name* : programming for problem solving 
 
-. Branch : First year CSE Data Science 
+ *Branch* : First year CSE Data Science (Division F)
 
-.  Academic Year : 2026-2027
+ *Academic Year* : 2026-2027
 
 # Repository strcture 
 
-assignment1_a.c - Syntax Error Debugging
+assignment1_a.c - Syntax error fix (missing ; and &)
+assignment1_b.c - Logical error fix (= vs >=)
+assignment1_c.c - Infinite loop fix (count++ → count--)
+assignment2.c - Basic File I/O (Write & Read)
+assignment3.c - Multiple Student Records Handling via Loops
+assignment5.c - AI-commented version of Assignment 3
 
-. assignment1_b.c - Logical Error Debugging
-
-. assignment1_c.c - Infinite Loop Debugging
-
-. assignment2.c - File Writing and Reading
-
-. assignment3.c - Multiple Student Record
-
-. assignment5.c - AI Code Documentation and comments
 
