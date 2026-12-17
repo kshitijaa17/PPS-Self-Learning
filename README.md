@@ -7,7 +7,7 @@ Welcome to my repository for the Programming Through Problem Solving (PPS) cours
 - **Course Name:** Programming Through Problem Solving (PPS)
 - **Branch / Department:** DS / First Year (Division F)
 - **Academic Year:** 2026-2027
-
+- ** Github :**  https://github.com/kshitijaa17/PPS-Self-Learning
 
 # 📁 Repository strcture 
 
